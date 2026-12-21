@@ -1,4 +1,4 @@
-FROM novosga/novosga:2.3.4
+FROM novosga/novosga:2.3.5
 
 #Set the default parameters
 ENV APP_ENV=prod \
